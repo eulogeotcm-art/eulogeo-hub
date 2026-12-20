@@ -90,9 +90,9 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--gold); outline-of
 .hero h1 { font-size: clamp(2.8rem, 9vw, 4.5rem); line-height: 1.05; }
 .section { padding: 3.75rem 0; scroll-margin-top: 96px; }
 .section h2 { font-size: clamp(1.9rem, 5vw, 2.6rem); letter-spacing: 0.02em; margin: 0 0 0.75rem; }
-.section h2::after { content: ""; display: block; width: 64px; height: 3px; background: var(--gold); margin: 0.85rem auto 0; border-radius: 999px; }
+.section h2::after { content: ""; display: block; width: 64px; height: 3px; background: var(--gold); margin: 0.85rem 0 0; border-radius: 999px; }
 .section h3 { font-size: 1.35rem; margin: 1.75rem 0 1rem; }
-.lede { max-width: 44rem; margin: 0 auto 2rem; font-size: 1.05rem; line-height: 1.7; }
+.lede { max-width: 44rem; margin: 0 0 2rem; font-size: 1.05rem; line-height: 1.7; }
 .grid { gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); align-items: stretch; }
 .card { display: flex; flex-direction: column; height: 100%; padding: 1.5rem; border-radius: 16px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
 .card h3, .card h4 { margin: 0.5rem 0; font-size: 1.2rem; line-height: 1.35; }
